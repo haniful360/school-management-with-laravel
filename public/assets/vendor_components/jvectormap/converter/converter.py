@@ -14,6 +14,8 @@ import json
 import codecs
 import copy
 
+import utils.transport
+import utils.session
 class Map:
   def __init__(self, name, language):
     self.paths = {}
